@@ -4,13 +4,19 @@
 
   <url>
     <loc>http://localhost:1313/</loc>
-    <lastmod>2026-07-14T00:00:00+00:00</lastmod>
+    <lastmod>2026-12-12T00:00:00+00:00</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>http://localhost:1313/posts/</loc>
-    <lastmod>2026-07-14T00:00:00+00:00</lastmod>
+    <lastmod>2026-12-12T00:00:00+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>http://localhost:1313/posts/body-wash-that-smells-good-all-day/</loc>
+    <lastmod>2026-12-12T00:00:00+00:00</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
   </url>
@@ -94,12 +100,6 @@
   </url>
   <url>
     <loc>http://localhost:1313/posts/top-10-kitchen-gadgets-youll-actually-use-daily/</loc>
-    <lastmod>2025-07-03T06:32:00+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>http://localhost:1313/posts/top-5-body-washes-that-smell-amazing-and-last-all-day/</loc>
     <lastmod>2025-07-03T06:32:00+00:00</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
